@@ -1,0 +1,4 @@
+../Core/Src/freertos.c:94:6:MX_FREERTOS_Init	1
+../Core/Src/freertos.c:145:6:AppTask_High	2
+../Core/Src/freertos.c:170:6:AppTask_Middle	1
+../Core/Src/freertos.c:191:6:AppTask_Low	2
